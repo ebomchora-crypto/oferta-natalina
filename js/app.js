@@ -31,29 +31,39 @@
   });
 
   /* ---------- Contagem regressiva real até 24/12 ---------- */
-  function target() {
-    var now = new Date(), y = now.getFullYear();
-    var mm = ("0" + C.COUNTDOWN_MONTH).slice(-2), dd = ("0" + C.COUNTDOWN_DAY).slice(-2);
-    var t = new Date(y + "-" + mm + "-" + dd + "T23:59:59" + C.TIMEZONE_OFFSET);
-    return t;
+  /* ---------- Contagem regressiva real (data fixa, sem reinício) ---------- */
+  function endOf(d) {
+    var y = new Date().getFullYear();
+    var mm = ("0" + d.month).slice(-2), dd = ("0" + d.day).slice(-2);
+    return new Date(y + "-" + mm + "-" + dd + "T23:59:59" + C.TIMEZONE_OFFSET);
   }
-  var end = target();
-  var el = { d: document.getElementById("cd-d"), h: document.getElementById("cd-h"), m: document.getElementById("cd-m"), s: document.getElementById("cd-s") };
   function pad(n) { return n < 10 ? "0" + n : "" + n; }
+  var offerEnd = endOf(C.OFFER_END), xmasEnd = endOf(C.CHRISTMAS);
+  var offerEls = document.querySelectorAll('[data-countdown="offer"]');
+  var xmasEls = document.querySelectorAll("[data-christmas-days]");
+  var afterOffer = document.getElementById("after-offer");
+  var timer;
+
   function tick() {
-    var diff = end - Date.now();
-    if (diff <= 0) {
-      document.getElementById("countdown").hidden = true;
-      document.getElementById("cd-label").textContent = "O Natal chegou! Aproveite para já deixar as receitas prontas para o próximo ano.";
-      clearInterval(timer); return;
+    var now = Date.now(), diff = offerEnd - now, live = diff > 0;
+    offerEls.forEach(function (n) { n.hidden = !live; });
+    if (afterOffer) afterOffer.hidden = live;
+    if (live) {
+      var s = Math.floor(diff / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+      document.querySelectorAll('[data-countdown="offer"] [data-u]').forEach(function (n) {
+        var u = n.getAttribute("data-u");
+        n.textContent = u === "d" ? d : pad(u === "h" ? h : u === "m" ? m : sec);
+      });
+      document.querySelectorAll('[data-fmt="short"]').forEach(function (n) {
+        n.textContent = d + "d " + pad(h) + ":" + pad(m) + ":" + pad(sec);
+      });
     }
-    var s = Math.floor(diff / 1000);
-    el.d.textContent = Math.floor(s / 86400);
-    el.h.textContent = pad(Math.floor(s % 86400 / 3600));
-    el.m.textContent = pad(Math.floor(s % 3600 / 60));
-    el.s.textContent = pad(s % 60);
+    var xd = Math.ceil((xmasEnd - now) / 86400000);
+    var txt = xd > 1 ? "faltam " + xd + " dias para o Natal" : xd === 1 ? "o Natal é amanhã" : xd === 0 ? "hoje é Natal" : "";
+    xmasEls.forEach(function (n) { n.textContent = txt; });
+    if (!live && now > xmasEnd) clearInterval(timer);
   }
-  var timer = setInterval(tick, 1000); tick();
+  timer = setInterval(tick, 1000); tick();
 
   /* ---------- Botão fixo mobile: aparece após a 1ª dobra, some na oferta ---------- */
   var sticky = document.getElementById("sticky-cta");
