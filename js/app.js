@@ -30,7 +30,6 @@
     });
   });
 
-  /* ---------- Contagem regressiva real até 24/12 ---------- */
   /* ---------- Contagem regressiva real (data fixa, sem reinício) ---------- */
   function endOf(d) {
     var y = new Date().getFullYear();
@@ -38,28 +37,20 @@
     return new Date(y + "-" + mm + "-" + dd + "T23:59:59" + C.TIMEZONE_OFFSET);
   }
   function pad(n) { return n < 10 ? "0" + n : "" + n; }
-  var offerEnd = endOf(C.OFFER_END), xmasEnd = endOf(C.CHRISTMAS);
-  var offerEls = document.querySelectorAll('[data-countdown="offer"]');
-  var xmasEls = document.querySelectorAll("[data-christmas-days]");
+  var offerMode = !!C.OFFER_ENDS_20_12;
+  var end = endOf(offerMode ? C.OFFER_END : C.CHRISTMAS);
+  var cdEls = document.querySelectorAll("[data-countdown]");
+  var texts = offerMode
+    ? { title: "⏳ Oferta termina em", label: "Válida até 20/12/2026" }
+    : { title: "⏳ Faltam para a ceia de Natal", label: "Até 24/12/2026" };
+  document.querySelectorAll("[data-t]").forEach(function (n) { n.textContent = texts[n.getAttribute("data-t")]; });
   var timer;
-
   function tick() {
-    var now = Date.now(), diff = offerEnd - now, live = diff > 0;
-    offerEls.forEach(function (n) { n.hidden = !live; });
-    if (live) {
-      var s = Math.floor(diff / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
-      document.querySelectorAll('[data-countdown="offer"] [data-u]').forEach(function (n) {
-        var u = n.getAttribute("data-u");
-        n.textContent = u === "d" ? d : pad(u === "h" ? h : u === "m" ? m : sec);
-      });
-      document.querySelectorAll('[data-fmt="short"]').forEach(function (n) {
-        n.textContent = d + "d " + pad(h) + ":" + pad(m) + ":" + pad(sec);
-      });
-    }
-    var xd = Math.ceil((xmasEnd - now) / 86400000);
-    var txt = xd > 1 ? "faltam " + xd + " dias para o Natal" : xd === 1 ? "o Natal é amanhã" : xd === 0 ? "hoje é Natal" : "";
-    xmasEls.forEach(function (n) { n.textContent = txt; });
-    if (!live && now > xmasEnd) clearInterval(timer);
+    var diff = end - Date.now(), live = diff > 0;
+    cdEls.forEach(function (n) { n.hidden = !live; });
+    if (!live) { clearInterval(timer); return; }
+    var s = Math.floor(diff / 1000), v = { d: Math.floor(s / 86400), h: pad(Math.floor(s % 86400 / 3600)), m: pad(Math.floor(s % 3600 / 60)), s: pad(s % 60) };
+    document.querySelectorAll("[data-u]").forEach(function (n) { n.textContent = v[n.getAttribute("data-u")]; });
   }
   timer = setInterval(tick, 1000); tick();
 
