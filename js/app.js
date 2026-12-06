@@ -41,13 +41,11 @@
   var offerEnd = endOf(C.OFFER_END), xmasEnd = endOf(C.CHRISTMAS);
   var offerEls = document.querySelectorAll('[data-countdown="offer"]');
   var xmasEls = document.querySelectorAll("[data-christmas-days]");
-  var afterOffer = document.getElementById("after-offer");
   var timer;
 
   function tick() {
     var now = Date.now(), diff = offerEnd - now, live = diff > 0;
     offerEls.forEach(function (n) { n.hidden = !live; });
-    if (afterOffer) afterOffer.hidden = live;
     if (live) {
       var s = Math.floor(diff / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
       document.querySelectorAll('[data-countdown="offer"] [data-u]').forEach(function (n) {
