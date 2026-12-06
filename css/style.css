@@ -46,8 +46,8 @@ h3{font-size:1.2rem;font-weight:600}
 
 /* Hero */
 .hero{position:relative;background:var(--green);color:#fff;overflow:hidden;padding:36px 0 56px}
-.hero__bg{position:absolute;inset:0;background:url(../images/hero.webp) center/cover no-repeat;opacity:.28}
-.hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,48,30,.55),var(--green) 92%)}
+.hero__bg{position:absolute;inset:0;background:url(../images/hero.webp) center/cover no-repeat;opacity:.6}
+.hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,48,30,.94) 0%,rgba(13,48,30,.72) 55%,rgba(13,48,30,.5) 100%),linear-gradient(180deg,transparent 60%,var(--green))}
 .hero__grid{position:relative;display:grid;gap:36px;align-items:center}
 .lead{font-size:1.1rem;color:#f1ead8;max-width:560px}
 .quick{list-style:none;padding:0;margin:1.4rem 0 1.8rem;display:grid;gap:10px}
@@ -80,8 +80,12 @@ h3{font-size:1.2rem;font-weight:600}
 /* Cards */
 .cards{display:grid;gap:18px;margin-top:28px}
 .card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 24px rgba(13,48,30,.12);border:1px solid #efe3c8}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.card h3{margin:0;padding:16px 18px;color:var(--green)}
+.card{position:relative;background:var(--green)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.card:hover img{transform:scale(1.04)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,30,18,.92))}
+.card h3{position:absolute;z-index:1;left:0;right:0;bottom:0;margin:0;padding:18px;color:#fff;font-size:1.25rem}
+.card h3::before{content:"";display:block;width:34px;height:3px;background:var(--gold);margin-bottom:8px}
 
 /* Checklist */
 .checklist{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;gap:12px}
@@ -159,3 +163,9 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
   .price-note{text-align:left}
   .book{width:300px}
 }
+
+.trust{background:#fff;border-bottom:1px solid #efe3c8}
+.trust__row{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;padding:16px 0;font-size:.82rem;font-weight:600;color:var(--green);text-align:center}
+@media (min-width:700px){.trust__row{display:flex;justify-content:space-between;font-size:.92rem}}
+.offer__price em{display:block;font-style:normal;font-size:.9rem;color:var(--green);font-weight:600;margin-top:2px}
+.footer .credits{max-width:760px;margin:10px auto 0;font-size:.72rem;opacity:.65}
