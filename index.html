@@ -44,6 +44,8 @@
 
     <div class="hero__cover">
       <div class="book" role="img" aria-label="Capa do livro 519 Receitas Natalinas — Sabores de Natal">
+        <img class="book__photo" src="images/cover.webp" alt="" aria-hidden="true">
+        <div class="book__shade" aria-hidden="true"></div>
         <div class="book__inner">
           <span class="book__star" aria-hidden="true">✦</span>
           <span class="book__kicker">Sabores de Natal</span>
@@ -58,12 +60,16 @@
   </div>
 </section>
 
-<div class="trust" role="list">
-  <div class="container trust__row">
-    <span role="listitem">📱 Celular, tablet e PC</span>
-    <span role="listitem">⚡ Acesso imediato</span>
-    <span role="listitem">🛡️ Garantia de 7 dias</span>
-    <span role="listitem">💳 Pagamento único</span>
+<div class="trust-wrap">
+  <div class="container">
+    <div class="trust" role="list">
+      <div class="trust__row">
+        <span role="listitem">📱 Celular, tablet e PC</span>
+        <span role="listitem">⚡ Acesso imediato</span>
+        <span role="listitem">🛡️ Garantia de 7 dias</span>
+        <span role="listitem">💳 Pagamento único</span>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -74,11 +80,26 @@
     <p class="section-intro reveal">Peru douradinho, farofa crocante, acompanhamentos irresistíveis e sobremesas que todo mundo vai querer repetir. Agora você pode encontrar tudo isso em uma única coleção de receitas natalinas.</p>
 
     <div class="gallery reveal">
-      <figure class="gallery__main"><img src="images/carnes.webp" alt="Peru assado com legumes" width="800" height="600" loading="lazy" decoding="async"><figcaption>Carnes e pratos principais</figcaption></figure>
-      <figure><img src="images/entradas.webp" alt="Petiscos e entradas em uma travessa" width="800" height="600" loading="lazy" decoding="async"><figcaption>Entradas e petiscos</figcaption></figure>
-      <figure><img src="images/massas.webp" alt="Pratos assados no forno, gratinados" width="800" height="600" loading="lazy" decoding="async"><figcaption>Massas e pratos de forno</figcaption></figure>
-      <figure><img src="images/saladas.webp" alt="Salada fresca e colorida" width="800" height="600" loading="lazy" decoding="async"><figcaption>Saladas e acompanhamentos</figcaption></figure>
-      <figure><img src="images/sobremesas.webp" alt="Sobremesas com chocolate e frutas vermelhas" width="800" height="600" loading="lazy" decoding="async"><figcaption>Sobremesas natalinas</figcaption></figure>
+      <figure class="recipe-card gallery__main">
+        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🦃</span><img src="images/carnes.webp" alt="Peru e costela assados, fatiados" width="900" height="675" loading="lazy" decoding="async"></div>
+        <figcaption>Carnes e pratos principais</figcaption>
+      </figure>
+      <figure class="recipe-card">
+        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🥂</span><img src="images/entradas.webp" alt="Petiscos e entradas em uma travessa" width="900" height="675" loading="lazy" decoding="async"></div>
+        <figcaption>Entradas e petiscos</figcaption>
+      </figure>
+      <figure class="recipe-card">
+        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🍝</span><img src="images/massas.webp" alt="Pratos assados no forno, gratinados" width="900" height="675" loading="lazy" decoding="async"></div>
+        <figcaption>Massas e pratos de forno</figcaption>
+      </figure>
+      <figure class="recipe-card">
+        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🥗</span><img src="images/saladas.webp" alt="Salada fresca e colorida" width="900" height="675" loading="lazy" decoding="async"></div>
+        <figcaption>Saladas e acompanhamentos</figcaption>
+      </figure>
+      <figure class="recipe-card">
+        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🍰</span><img src="images/sobremesas.webp" alt="Sobremesas com chocolate e frutas vermelhas" width="900" height="675" loading="lazy" decoding="async"></div>
+        <figcaption>Sobremesas natalinas</figcaption>
+      </figure>
     </div>
     <p class="note">Imagens ilustrativas.</p>
   </div>
@@ -100,35 +121,26 @@
     </ul>
 
     <p class="preview-title reveal">Veja como o livro é organizado</p>
-    <div class="pages reveal" aria-label="Exemplo do formato das páginas do livro">
-      <div class="page">
-        <p class="page__h">Índice</p>
-        <ul class="page__idx">
-          <li>Entradas e petiscos <i></i></li>
-          <li>Carnes e pratos principais <i></i></li>
-          <li>Massas e pratos de forno <i></i></li>
-          <li>Saladas e acompanhamentos <i></i></li>
-          <li>Sobremesas natalinas <i></i></li>
+    <div class="openbook reveal" aria-label="Exemplo do formato das páginas do livro">
+      <div class="ob-page ob-page--index">
+        <p class="ob-page__label">Índice</p>
+        <ul class="ob-idx">
+          <li><span>Entradas e petiscos</span><i></i></li>
+          <li><span>Carnes e pratos principais</span><i></i></li>
+          <li><span>Massas e pratos de forno</span><i></i></li>
+          <li><span>Saladas e acompanhamentos</span><i></i></li>
+          <li><span>Sobremesas natalinas</span><i></i></li>
         </ul>
-        <p class="page__f">Toque e vá direto à receita</p>
+        <p class="ob-bookmark">🔖 Toque e vá direto à receita</p>
       </div>
-      <div class="page">
-        <p class="page__h">Receita</p>
-        <img src="images/carnes.webp" alt="" width="400" height="300" loading="lazy" decoding="async">
-        <div class="page__meta"><span>⏱ Tempo</span><span>🍽 Rendimento</span></div>
-        <p class="page__s">Ingredientes</p>
+      <div class="ob-page ob-page--recipe">
+        <div class="ob-recipe__photo"><img src="images/carnes.webp" alt="" width="500" height="280" loading="lazy" decoding="async"></div>
+        <p class="ob-recipe__title">Peru Assado com Ervas</p>
+        <div class="ob-recipe__meta"><span>⏱ Tempo de preparo</span><span>🍽 Rendimento</span></div>
+        <p class="ob-page__sub">Ingredientes</p>
         <div class="sk"><i></i><i></i><i></i></div>
-        <p class="page__s">Modo de preparo</p>
+        <p class="ob-page__sub">Modo de preparo</p>
         <div class="sk"><i></i><i></i><i></i><i></i></div>
-      </div>
-      <div class="page">
-        <p class="page__h">Dicas culinárias</p>
-        <img src="images/sobremesas.webp" alt="" width="400" height="300" loading="lazy" decoding="async">
-        <p class="page__s">Ingredientes</p>
-        <div class="sk"><i></i><i></i></div>
-        <p class="page__s">Modo de preparo</p>
-        <div class="sk"><i></i><i></i><i></i></div>
-        <p class="page__tip">💡 Dica para um resultado ainda melhor</p>
       </div>
     </div>
     <p class="note note--light">Ilustração do formato das páginas. O conteúdo completo está no livro.</p>
@@ -165,7 +177,7 @@
     </div>
     <p class="countdown-label" data-countdown hidden data-t="label"></p>
 
-    <a href="#oferta" class="btn btn--gold" data-checkout data-cta="urgencia">QUERO GARANTIR MINHAS RECEITAS</a>
+    <a href="#oferta" class="btn btn--gold btn--pulse" data-checkout data-cta="urgencia">QUERO GARANTIR MINHAS RECEITAS</a>
   </div>
 </section>
 
@@ -173,6 +185,7 @@
 <section class="section section--cream" id="oferta">
   <div class="container narrow">
     <div class="offer reveal">
+      <span class="offer__ribbon">🎄 Oferta de Natal</span>
       <p class="offer__tag">Livro digital completo</p>
       <h2>519 Receitas Natalinas<small>Sabores de Natal</small></h2>
       <ul class="offer__list">
@@ -224,12 +237,12 @@
   <div class="container">
     <p><strong>519 Receitas Natalinas — Sabores de Natal</strong></p>
     <p class="small">Produto digital. Imagens ilustrativas. Pagamento processado pela Cakto.</p>
-    <p class="small credits">Fotos via Wikimedia Commons: peru assado © Peachyeung316 (CC BY-SA 4.0) · petiscos © Janbies (CC BY-SA 4.0) · prato de forno © Andy Fogg (CC BY 2.0) · salada © Horacio Cambeiro (CC BY-SA 3.0) · sobremesa © Brina Blum (CC0). Recortadas.</p>
+    <p class="small credits">Fotos via Wikimedia Commons: mesa de Natal e capa © Chris Olszewski (CC BY-SA 4.0) · carnes © Peachyeung316 (CC BY-SA 4.0) · petiscos © Janbies (CC BY-SA 4.0) · massas © Ricettario di Mamidoli (CC BY-SA 4.0) · salada © Benreis (CC BY-SA 4.0) · sobremesa © Brina Blum (CC0). Recortadas e tratadas.</p>
   </div>
 </footer>
 
 <div class="sticky-cta" id="sticky-cta">
-  <a href="#oferta" class="btn btn--primary btn--block" data-checkout data-cta="sticky">
+  <a href="#oferta" class="btn btn--primary btn--block btn--pulse" data-checkout data-cta="sticky">
     QUERO MINHAS 519 RECEITAS <span class="sticky-cta__price">· R$ 9,90</span>
   </a>
 </div>
