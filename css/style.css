@@ -161,10 +161,10 @@ h3{font-size:1.2rem;font-weight:600}
 .offer{position:relative;background:#fff;border:3px solid var(--gold);border-radius:var(--radius-lg);padding:38px 26px 30px;text-align:center;box-shadow:var(--shadow-lg)}
 .offer__ribbon{position:absolute;top:-2px;left:50%;transform:translate(-50%,-100%);background:linear-gradient(180deg,var(--gold-2),var(--gold));color:var(--green-3);font-weight:700;font-size:.78rem;letter-spacing:.06em;padding:8px 20px;border-radius:99px 99px 0 0;box-shadow:0 -4px 12px rgba(0,0,0,.15);white-space:nowrap}
 .offer__tag{display:inline-block;background:var(--green);color:var(--gold);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:7px 16px;border-radius:99px;margin:10px 0 16px}
-.offer h2{margin-bottom:.3em}
+.offer h2{margin-bottom:.3em;color:var(--green)}
 .offer h2 small{display:block;font:500 1rem var(--sans);color:var(--muted);margin-top:4px}
 .offer__list{list-style:none;padding:0;margin:0 0 24px;text-align:left;display:grid;gap:11px;max-width:380px;margin-inline:auto}
-.offer__list li{position:relative;padding-left:34px;font-size:.98rem}
+.offer__list li{position:relative;padding-left:34px;font-size:.98rem;color:var(--ink)}
 .offer__list li::before{content:"✓";position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;background:var(--green);color:var(--gold);font-size:.8rem;font-weight:800;display:grid;place-items:center}
 .offer__price{margin:0 0 22px;color:var(--muted)}
 .offer__price span{display:block;font-size:.92rem;font-weight:700;letter-spacing:.16em}
