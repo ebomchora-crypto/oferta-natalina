@@ -9,9 +9,13 @@
   KEYS.forEach(function (k) { if (params.get(k)) saved[k] = params.get(k); });
   try { sessionStorage.setItem("tracking", JSON.stringify(saved)); } catch (e) {}
 
-  var url = new URL(C.CHECKOUT_URL);
-  Object.keys(saved).forEach(function (k) { url.searchParams.set(k, saved[k]); });
-  var checkoutHref = url.toString();
+  function buildHref(base) {
+    var u = new URL(base);
+    Object.keys(saved).forEach(function (k) { u.searchParams.set(k, saved[k]); });
+    return u.toString();
+  }
+  var checkoutHref = buildHref(C.CHECKOUT_URL);
+  var checkoutHrefCompleta = buildHref(C.CHECKOUT_URL_COMPLETA || C.CHECKOUT_URL);
 
   /* ---------- Meta Pixel ---------- */
   if (C.META_PIXEL_ID) {
@@ -23,10 +27,13 @@
 
   /* ---------- CTAs ---------- */
   document.querySelectorAll("[data-checkout]").forEach(function (a) {
-    a.href = checkoutHref;
+    var isCompleta = a.getAttribute("data-offer") === "completa";
+    a.href = isCompleta ? checkoutHrefCompleta : checkoutHref;
     a.rel = "noopener";
     a.addEventListener("click", function () {
-      if (window.fbq) fbq("track", "InitiateCheckout", { value: 9.90, currency: "BRL", content_name: "519 Receitas Natalinas" });
+      if (!window.fbq) return;
+      if (isCompleta) fbq("track", "InitiateCheckout", { value: 19.99, currency: "BRL", content_name: "1087 Receitas Especiais — Natal e Réveillon" });
+      else fbq("track", "InitiateCheckout", { value: 9.90, currency: "BRL", content_name: "519 Receitas Natalinas" });
     });
   });
 
@@ -57,7 +64,7 @@
   /* ---------- Botão fixo mobile: aparece após a 1ª dobra, some na oferta ---------- */
   var sticky = document.getElementById("sticky-cta");
   var heroCta = document.querySelector('[data-cta="hero"]');
-  var offer = document.getElementById("oferta");
+  var offer = document.getElementById("ofertas");
   var heroOut = false, offerIn = false;
   function upd() { sticky.classList.toggle("is-visible", heroOut && !offerIn); }
   if ("IntersectionObserver" in window) {
