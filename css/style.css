@@ -323,3 +323,18 @@ details p{margin:0;padding:0 20px 20px;color:var(--muted)}
   .cta-block .btn{width:auto}
   .book{width:300px}
 }
+
+/* ---------- Visual mais limpo ---------- */
+.hero__bg{background:radial-gradient(120% 90% at 50% 0%,#14432b,var(--green-3) 70%)}
+.hero__bg::after{display:none}
+.topbar{animation:none}
+.topbar::before{display:none}
+.gallery{grid-template-columns:repeat(3,1fr)!important;gap:12px}
+.gallery .recipe-card{grid-column:auto!important;grid-row:auto!important;box-shadow:none;border:0;background:transparent;padding:0}
+.gallery .recipe-card__frame{aspect-ratio:4/3!important;height:auto!important}
+.gallery .recipe-card__tag{display:none}
+.gallery .recipe-card figcaption{font:600 .95rem/1.25 var(--sans);text-align:center}
+.bonus-card{box-shadow:none}
+@media (max-width:1199px){
+  .hero.vh .lead{margin-bottom:clamp(12px,2.4svh,22px)}
+}

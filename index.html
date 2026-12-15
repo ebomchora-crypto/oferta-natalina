@@ -10,7 +10,6 @@
 <meta property="og:description" content="Receitas fáceis, explicadas passo a passo. Acesso imediato pelo celular.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/hero.webp">
-<link rel="preload" as="image" href="images/hero.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap">
@@ -18,7 +17,7 @@
 </head>
 <body>
 
-<div class="topbar" role="note">🎄 Garanta suas receitas de Natal com desconto especial! <span class="topbar__timer" data-topbar-timer>· faltam --d --h --min</span></div>
+<div class="topbar" role="note">Oferta de Natal <span class="topbar__timer" data-topbar-timer>· faltam --d --h --min</span></div>
 
 <main>
 
@@ -35,11 +34,6 @@
 
       <p class="lead">Passo a passo, explicado de um jeito simples, sem precisar ser cozinheiro.</p>
 
-      <ul class="quick" aria-label="Benefícios">
-        <li><span class="ico" aria-hidden="true">✓</span> Abre no celular, tablet ou computador.</li>
-        <li><span class="ico" aria-hidden="true">✓</span> Acesso imediato depois do pagamento.</li>
-      </ul>
-
       <div class="cta-block">
         <a href="#ofertas" class="btn btn--primary" data-checkout data-cta="hero">QUERO MINHAS RECEITAS AGORA</a>
       </div>
@@ -47,53 +41,28 @@
   </div>
 </section>
 
-<div class="trust-wrap">
-  <div class="container">
-    <div class="trust" role="list">
-      <div class="trust__row">
-        <span role="listitem">📱 Celular, tablet e PC</span>
-        <span role="listitem">⚡ Acesso imediato</span>
-        <span role="listitem">🛡️ Garantia de 7 dias</span>
-        <span role="listitem">💳 Pagamento único</span>
-      </div>
-    </div>
-  </div>
-</div>
-
 <!-- 2. O QUE VOCÊ RECEBE -->
 <section class="section section--cream vh" id="prova">
   <div class="container">
     <h2 class="reveal center">Veja o que você vai receber</h2>
-    <p class="section-intro reveal center">Entradas, pratos principais, acompanhamentos e sobremesas.</p>
-
     <div class="gallery reveal">
-      <figure class="recipe-card gallery__main">
+      <figure class="recipe-card">
         <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🦃</span><img src="images/carnes.webp" alt="Peru e costela assados, fatiados" width="900" height="675" loading="lazy" decoding="async"></div>
         <figcaption>Carnes e pratos principais</figcaption>
       </figure>
-      <figure class="recipe-card">
-        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🥂</span><img src="images/entradas.webp" alt="Petiscos e entradas em uma travessa" width="900" height="675" loading="lazy" decoding="async"></div>
-        <figcaption>Entradas e petiscos</figcaption>
-      </figure>
-      <figure class="recipe-card">
+            <figure class="recipe-card">
         <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🍝</span><img src="images/massas.webp" alt="Pratos assados no forno, gratinados" width="900" height="675" loading="lazy" decoding="async"></div>
         <figcaption>Massas e pratos de forno</figcaption>
       </figure>
-      <figure class="recipe-card">
-        <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🥗</span><img src="images/saladas.webp" alt="Salada fresca e colorida" width="900" height="675" loading="lazy" decoding="async"></div>
-        <figcaption>Saladas e acompanhamentos</figcaption>
-      </figure>
-      <figure class="recipe-card">
+            <figure class="recipe-card">
         <div class="recipe-card__frame"><span class="recipe-card__tag" aria-hidden="true">🍰</span><img src="images/sobremesas.webp" alt="Sobremesas com chocolate e frutas vermelhas" width="900" height="675" loading="lazy" decoding="async"></div>
         <figcaption>Sobremesas natalinas</figcaption>
       </figure>
     </div>
-    <p class="note">Imagens ilustrativas.</p>
 
     <ul class="simple-list reveal">
       <li>519 receitas de Natal, em português simples.</li>
       <li>Ingredientes e passo a passo em cada receita.</li>
-      <li>Acesso na hora, no celular, tablet ou PC.</li>
     </ul>
 
     <div class="center"><a href="#ofertas" class="btn btn--gold" data-checkout data-cta="prova">QUERO MINHAS RECEITAS</a></div>
@@ -103,32 +72,26 @@
 <!-- 3. BÔNUS -->
 <section class="section section--white vh" id="bonus">
   <div class="container narrow center">
-    <span class="eyebrow eyebrow--dark reveal">E tem mais</span>
-    <h2 class="reveal">3 Bônus Grátis que vão deixar sua ceia impossível de dar errado</h2>
-    <p class="section-intro reveal">Quem garante a oferta leva de brinde:</p>
+    <h2 class="reveal">Você ainda leva 3 bônus grátis</h2>
 
     <div class="bonus-grid reveal">
       <div class="bonus-card">
-        <span class="bonus-card__badge">GRÁTIS</span>
         <span class="bonus-card__icon" aria-hidden="true">📋</span>
         <h3>Planejador de Ceia Completo</h3>
         <p>Data, convidados, cardápio e tarefas em um só lugar.</p>
       </div>
       <div class="bonus-card">
-        <span class="bonus-card__badge">GRÁTIS</span>
         <span class="bonus-card__icon" aria-hidden="true">🛒</span>
         <h3>Lista de Compras Pronta</h3>
         <p>Por categoria: vá ao mercado uma vez só.</p>
       </div>
       <div class="bonus-card">
-        <span class="bonus-card__badge">GRÁTIS</span>
         <span class="bonus-card__icon" aria-hidden="true">⏰</span>
         <h3>Cronograma do Dia</h3>
         <p>Hora a hora, do primeiro prato ao brinde.</p>
       </div>
     </div>
 
-    <p class="bonus-promise reveal">🎁 <strong>Nossa promessa:</strong> uma ceia mais organizada e tranquila, ou você usa sua garantia de 7 dias.</p>
   </div>
 </section>
 
@@ -137,24 +100,13 @@
   <div class="container">
     <h2 class="reveal center">Escolha sua oferta</h2>
 
-    <p class="cd-title reveal center" data-countdown hidden data-t="title"></p>
-    <div class="countdown reveal" data-countdown role="timer" aria-live="off" aria-label="Contagem regressiva" hidden>
-      <div><span data-u="d">--</span><small>dias</small></div>
-      <div><span data-u="h">--</span><small>horas</small></div>
-      <div><span data-u="m">--</span><small>min</small></div>
-      <div><span data-u="s">--</span><small>seg</small></div>
-    </div>
-    <p class="countdown-label reveal center" data-countdown hidden data-t="label"></p>
-
     <div class="offers-grid">
       <div class="offer reveal">
-        <p class="offer__tag">Oferta Essencial</p>
         <div class="offer__cover"><img src="images/oferta-essencial.webp" alt="Capa: 519 Receitas Natalinas" width="900" height="900" loading="lazy"></div>
         <h2>519 Receitas de Natal</h2>
         <ul class="offer__list">
           <li>519 receitas de Natal completas.</li>
-          <li><strong>+ 3 bônus grátis</strong> de brinde.</li>
-          <li>Acesso imediato. Pagamento único.</li>
+          <li>Mais 3 bônus grátis.</li>
         </ul>
         <p class="offer__price"><span>APENAS</span> <strong>R$ 9,90</strong></p>
         <a href="#ofertas" class="btn btn--primary btn--block" data-checkout data-cta="oferta-essencial">QUERO ESSA OFERTA</a>
@@ -162,14 +114,12 @@
 
       <div class="offer offer--featured reveal">
         <span class="offer__ribbon offer__ribbon--best">🔥 Mais Vendida</span>
-        <p class="offer__tag">Oferta Completa</p>
         <div class="offer__cover"><img src="images/oferta-completa.webp" alt="Capa: 1087 Receitas Especiais, Natal e Réveillon" width="900" height="900" loading="lazy"></div>
         <h2>1087 Receitas Especiais</h2>
         <ul class="offer__list">
           <li>1087 receitas de Natal completas.</li>
           <li><strong>+ 427 receitas de Réveillon.</strong></li>
-          <li><strong>+ 3 bônus grátis</strong> de brinde.</li>
-          <li>Acesso imediato. Pagamento único.</li>
+          <li>Mais 3 bônus grátis.</li>
         </ul>
         <p class="offer__price"><span>APENAS</span> <strong>R$ 19,99</strong></p>
         <a href="#ofertas" class="btn btn--primary btn--block btn--pulse" data-checkout data-offer="completa" data-cta="oferta-completa">QUERO A OFERTA COMPLETA</a>
