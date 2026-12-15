@@ -32,7 +32,7 @@
     a.rel = "noopener";
     a.addEventListener("click", function () {
       if (!window.fbq) return;
-      if (isCompleta) fbq("track", "InitiateCheckout", { value: 19.99, currency: "BRL", content_name: "1087 Receitas Especiais — Natal e Réveillon" });
+      if (isCompleta) fbq("track", "InitiateCheckout", { value: 19.99, currency: "BRL", content_name: "1087 Receitas Especiais, Natal e Réveillon" });
       else fbq("track", "InitiateCheckout", { value: 9.90, currency: "BRL", content_name: "519 Receitas Natalinas" });
     });
   });
