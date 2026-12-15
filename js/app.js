@@ -69,6 +69,11 @@
   }
   timer = setInterval(tick, 1000); tick();
 
+  /* ---------- Hero ocupa a tela descontando a barra do topo ---------- */
+  var topbar = document.querySelector(".topbar");
+  function setTopbarH() { if (topbar) document.documentElement.style.setProperty("--topbar-h", topbar.offsetHeight + "px"); }
+  setTopbarH(); window.addEventListener("resize", setTopbarH);
+
   /* ---------- Botão fixo mobile: aparece após a 1ª dobra, some na oferta ---------- */
   var sticky = document.getElementById("sticky-cta");
   var heroCta = document.querySelector('[data-cta="hero"]');
