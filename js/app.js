@@ -74,22 +74,12 @@
   function setTopbarH() { if (topbar) document.documentElement.style.setProperty("--topbar-h", topbar.offsetHeight + "px"); }
   setTopbarH(); window.addEventListener("resize", setTopbarH);
 
-  /* ---------- Botão fixo mobile: aparece após a 1ª dobra, some na oferta ---------- */
-  var sticky = document.getElementById("sticky-cta");
-  var heroCta = document.querySelector('[data-cta="hero"]');
-  var offer = document.getElementById("ofertas");
-  var heroOut = false, offerIn = false;
-  function upd() { sticky.classList.toggle("is-visible", heroOut && !offerIn); }
   if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; upd(); }).observe(heroCta);
-    new IntersectionObserver(function (e) { offerIn = e[0].isIntersecting; upd(); }, { threshold: .25 }).observe(offer);
-
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } });
     }, { threshold: .12 });
     document.querySelectorAll(".reveal").forEach(function (n) { io.observe(n); });
   } else {
-    sticky.classList.add("is-visible");
     document.querySelectorAll(".reveal").forEach(function (n) { n.classList.add("in"); });
   }
 })();
