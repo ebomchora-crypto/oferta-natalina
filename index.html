@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>519 Receitas Natalinas: Sua ceia completa por R$ 9,90</title>
-<meta name="description" content="Sua ceia de Natal completa com 519 receitas por apenas R$ 9,90. Livro digital fácil de usar, com ingredientes e preparo passo a passo. Acesso imediato pelo celular.">
+<title>Livro Digital de Receitas de Natal: sua ceia completa e fácil</title>
+<meta name="description" content="Livro digital com receitas de Natal explicadas passo a passo, do jeito que todo mundo entende. Você recebe na hora e abre no celular.">
 <meta name="theme-color" content="#0D301E">
-<meta property="og:title" content="Sua Ceia de Natal Completa com 519 Receitas por Apenas R$ 9,90!">
-<meta property="og:description" content="Receitas fáceis, explicadas passo a passo. Acesso imediato pelo celular.">
+<meta property="og:title" content="Livro Digital de Receitas de Natal: sua ceia completa e fácil">
+<meta property="og:description" content="Receitas de Natal explicadas passo a passo. Você recebe na hora e abre no celular.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/hero.webp">
+<link rel="preload" as="image" href="images/oferta-essencial.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
@@ -18,160 +19,148 @@
 </head>
 <body>
 
-<div class="topbar" role="note">Oferta de Natal <span class="topbar__timer" data-topbar-timer>· faltam --d --h --min</span></div>
+<div class="topbar" role="note">🎄 Oferta de Natal <span class="topbar__timer" data-topbar-timer></span></div>
 
 <main>
 
 <!-- 1. INÍCIO -->
-<section class="hero vh">
+<section class="screen hero">
   <div class="hero__bg" aria-hidden="true"></div>
-  <div class="container hero__grid">
-    <div class="hero__text">
-      <span class="orn" aria-hidden="true">🎄 ✦ Natal em família ✦ 🎄</span>
-      <h1>Seu Livro Digital de <em>Receitas de Natal</em> para uma Ceia Completa e Fácil</h1>
-
-      <div class="hero__cover">
-        <img src="images/oferta-essencial.webp" alt="Capa do livro de receitas natalinas, Sabores de Natal" width="380" height="380" style="border-radius:14px;box-shadow:var(--shadow-lg);max-width:min(190px,48vw)">
-      </div>
-
-      <p class="lead">Passo a passo, explicado de um jeito simples, sem precisar ser cozinheiro.</p>
-
-      <div class="cta-block">
-        <a href="#ofertas" class="btn btn--primary" data-checkout data-cta="hero">QUERO MINHAS RECEITAS AGORA</a>
-      </div>
-    </div>
+  <div class="wrap hero__inner">
+    <p class="kicker">Para a sua ceia de Natal</p>
+    <h1>Seu Livro Digital de <span class="gold">Receitas de Natal</span> para uma Ceia Completa e Fácil</h1>
+    <img class="hero__cover" src="images/oferta-essencial.webp" alt="Capa do livro de receitas de Natal" width="380" height="380" fetchpriority="high">
+    <p class="hero__lead">Receitas explicadas passo a passo, do jeito que todo mundo entende.</p>
+    <a href="#ofertas" class="btn btn--red" data-checkout data-cta="hero">QUERO MINHAS RECEITAS</a>
+    <p class="hero__safe">🔒 Compra segura · Você recebe na hora</p>
   </div>
 </section>
 
-<!-- 2. O QUE VOCÊ RECEBE -->
-<section class="section section--cream vh" id="prova">
-  <div class="container">
-    <span class="orn" aria-hidden="true">✦ ✦ ✦</span>
-    <h2 class="reveal center">Veja o que você vai receber</h2>
-    <div class="gallery reveal">
-      <figure class="recipe-card">
-        <div class="recipe-card__frame"><img src="images/carnes.webp" alt="Peru e costela assados, fatiados" width="480" height="360" loading="lazy" decoding="async"></div>
-        <figcaption><span aria-hidden="true">🦃</span> Carnes e pratos principais</figcaption>
-      </figure>
-      <figure class="recipe-card">
-        <div class="recipe-card__frame"><img src="images/entradas.webp" alt="Petiscos e entradas em uma travessa" width="480" height="360" loading="lazy" decoding="async"></div>
-        <figcaption><span aria-hidden="true">🥂</span> Entradas e petiscos</figcaption>
-      </figure>
-      <figure class="recipe-card">
-        <div class="recipe-card__frame"><img src="images/massas.webp" alt="Pratos assados no forno, gratinados" width="480" height="360" loading="lazy" decoding="async"></div>
-        <figcaption><span aria-hidden="true">🍝</span> Massas e pratos de forno</figcaption>
-      </figure>
-      <figure class="recipe-card">
-        <div class="recipe-card__frame"><img src="images/sobremesas.webp" alt="Sobremesas com chocolate e frutas vermelhas" width="480" height="360" loading="lazy" decoding="async"></div>
-        <figcaption><span aria-hidden="true">🍰</span> Sobremesas natalinas</figcaption>
-      </figure>
+<!-- 2. O QUE TEM NO LIVRO -->
+<section class="screen sec sec--cream" id="livro">
+  <div class="wrap stack">
+    <h2>O que tem no livro</h2>
+    <div class="photos">
+      <figure><img src="images/carnes.webp" alt="Peru e costela assados" width="480" height="360" loading="lazy" decoding="async"><figcaption>Pratos principais</figcaption></figure>
+      <figure><img src="images/entradas.webp" alt="Petiscos em uma travessa" width="480" height="360" loading="lazy" decoding="async"><figcaption>Entradas e petiscos</figcaption></figure>
+      <figure><img src="images/massas.webp" alt="Prato gratinado no forno" width="480" height="360" loading="lazy" decoding="async"><figcaption>Pratos de forno</figcaption></figure>
+      <figure><img src="images/sobremesas.webp" alt="Sobremesas com frutas vermelhas" width="480" height="360" loading="lazy" decoding="async"><figcaption>Sobremesas</figcaption></figure>
     </div>
-
-    <ul class="simple-list reveal">
-      <li>519 receitas de Natal, em português simples.</li>
-      <li>Ingredientes e passo a passo em cada receita.</li>
+    <ul class="checks">
+      <li>A ceia inteira: entrada, prato principal e sobremesa.</li>
+      <li>Cada receita mostra os ingredientes e o modo de fazer.</li>
+      <li>Abre no celular, no tablet ou no computador.</li>
     </ul>
-
-    <div class="center"><a href="#ofertas" class="btn btn--gold" data-checkout data-cta="prova">QUERO MINHAS RECEITAS</a></div>
+    <a href="#ofertas" class="btn btn--gold" data-checkout data-cta="livro">QUERO MINHAS RECEITAS</a>
   </div>
 </section>
 
-<!-- 3. BÔNUS -->
-<section class="section section--white vh" id="bonus">
-  <div class="container narrow center">
-    <span class="orn orn--dark" aria-hidden="true">🎁 de presente 🎁</span>
-    <h2 class="reveal">Você ainda leva 3 bônus grátis</h2>
-
-    <div class="bonus-grid reveal">
-      <div class="bonus-card">
-        <span class="bonus-card__badge">GRÁTIS</span>
-        <span class="bonus-card__icon" aria-hidden="true">📋</span>
-        <h3>Planejador de Ceia Completo</h3>
-        <p>Data, convidados, cardápio e tarefas em um só lugar.</p>
+<!-- 3. PRESENTES -->
+<section class="screen sec sec--white" id="bonus">
+  <div class="wrap stack">
+    <div>
+      <p class="kicker kicker--red">De presente para você</p>
+      <h2>Você ainda ganha 3 presentes</h2>
+    </div>
+    <div class="gifts">
+      <div class="gift">
+        <span class="gift__icon" aria-hidden="true">📋</span>
+        <div><h3>Planejador da Ceia</h3><p>Anote convidados, cardápio e tarefas em um só lugar.</p></div>
+        <span class="gift__free">GRÁTIS</span>
       </div>
-      <div class="bonus-card">
-        <span class="bonus-card__badge">GRÁTIS</span>
-        <span class="bonus-card__icon" aria-hidden="true">🛒</span>
-        <h3>Lista de Compras Pronta</h3>
-        <p>Por categoria: vá ao mercado uma vez só.</p>
+      <div class="gift">
+        <span class="gift__icon" aria-hidden="true">🛒</span>
+        <div><h3>Lista de Compras Pronta</h3><p>Vá ao mercado uma vez só, sem esquecer nada.</p></div>
+        <span class="gift__free">GRÁTIS</span>
       </div>
-      <div class="bonus-card">
-        <span class="bonus-card__badge">GRÁTIS</span>
-        <span class="bonus-card__icon" aria-hidden="true">⏰</span>
-        <h3>Cronograma do Dia</h3>
-        <p>Hora a hora, do primeiro prato ao brinde.</p>
+      <div class="gift">
+        <span class="gift__icon" aria-hidden="true">⏰</span>
+        <div><h3>Horário de Cada Prato</h3><p>Saiba a hora certa de preparar cada coisa no dia.</p></div>
+        <span class="gift__free">GRÁTIS</span>
       </div>
     </div>
-
+    <p class="note-box">🎁 Os presentes vêm junto com qualquer uma das ofertas.</p>
   </div>
 </section>
 
 <!-- 4. OFERTAS -->
-<section class="section section--urgent vh" id="ofertas">
-  <div class="container">
-    <h2 class="reveal center">Escolha sua oferta</h2>
+<section class="screen sec sec--red" id="ofertas">
+  <div class="wrap wrap--wide stack">
+    <h2>Escolha a sua oferta</h2>
 
-    <div class="offers-grid">
-      <div class="offer reveal">
-        <div class="offer__cover"><img src="images/oferta-essencial.webp" alt="Capa: 519 Receitas Natalinas" width="380" height="380" loading="lazy"></div>
-        <h2>519 Receitas de Natal</h2>
+    <div class="offers">
+      <article class="offer offer--best">
+        <p class="offer__ribbon">🔥 A MAIS VENDIDA</p>
+        <div class="offer__head">
+          <img src="images/oferta-completa.webp" alt="Capa do livro de receitas de Natal e Ano Novo" width="380" height="380" loading="lazy">
+          <div>
+            <h3>Natal + Ano Novo</h3>
+            <p>Para a ceia e para a virada do ano</p>
+          </div>
+        </div>
         <ul class="offer__list">
-          <li>519 receitas de Natal completas.</li>
-          <li>Mais 3 bônus grátis.</li>
+          <li>1087 receitas de Natal</li>
+          <li>427 receitas de Ano Novo</li>
+          <li>Os 3 presentes grátis</li>
         </ul>
-        <p class="offer__price"><span>APENAS</span> <strong>R$ 9,90</strong></p>
-        <a href="#ofertas" class="btn btn--primary btn--block" data-checkout data-cta="oferta-essencial">QUERO ESSA OFERTA</a>
-      </div>
+        <div class="offer__buy">
+          <p class="offer__price"><small>Por apenas</small><strong>R$ 19,99</strong><small>Paga uma vez só</small></p>
+          <a href="#ofertas" class="btn btn--red btn--pulse" data-checkout data-offer="completa" data-cta="oferta-completa">QUERO ESTA</a>
+        </div>
+      </article>
 
-      <div class="offer offer--featured reveal">
-        <span class="offer__ribbon offer__ribbon--best">🔥 Mais Vendida</span>
-        <div class="offer__cover"><img src="images/oferta-completa.webp" alt="Capa: 1087 Receitas Especiais, Natal e Réveillon" width="380" height="380" loading="lazy"></div>
-        <h2>1087 Receitas Especiais</h2>
-        <ul class="offer__list">
-          <li>1087 receitas de Natal completas.</li>
-          <li><strong>+ 427 receitas de Réveillon.</strong></li>
-          <li>Mais 3 bônus grátis.</li>
-        </ul>
-        <p class="offer__price"><span>APENAS</span> <strong>R$ 19,99</strong></p>
-        <a href="#ofertas" class="btn btn--primary btn--block btn--pulse" data-checkout data-offer="completa" data-cta="oferta-completa">QUERO A OFERTA COMPLETA</a>
-      </div>
+      <article class="offer">
+        <div class="offer__head">
+          <img src="images/oferta-essencial.webp" alt="Capa do livro de receitas de Natal" width="380" height="380" loading="lazy">
+          <div>
+            <h3>Só o Natal</h3>
+            <p>519 receitas de Natal e os 3 presentes grátis</p>
+          </div>
+        </div>
+        <div class="offer__buy">
+          <p class="offer__price"><small>Por apenas</small><strong>R$ 9,90</strong><small>Paga uma vez só</small></p>
+          <a href="#ofertas" class="btn btn--green" data-checkout data-cta="oferta-essencial">QUERO ESTA</a>
+        </div>
+      </article>
     </div>
-    <p class="offers-secure">🔒 Compra 100% segura · 🛡️ Garantia de 7 dias</p>
+
+    <p class="safe-line">🔒 Compra segura · 🛡️ Garantia de 7 dias · Você recebe na hora</p>
   </div>
 </section>
 
 <!-- 5. DÚVIDAS -->
-<section class="section section--white vh" id="faq">
-  <div class="container narrow">
-    <h2 class="reveal center">Dúvidas frequentes</h2>
+<section class="screen sec sec--cream" id="duvidas">
+  <div class="wrap stack">
+    <h2>Dúvidas</h2>
     <div class="faq">
       <details>
-        <summary>Como receberei minhas receitas?</summary>
-        <p>Assim que o pagamento for confirmado, o acesso ao livro digital é liberado automaticamente.</p>
+        <summary>Como eu recebo o livro?</summary>
+        <p>Logo depois que o pagamento é aprovado, você recebe o livro para abrir no celular ou no computador.</p>
       </details>
       <details>
-        <summary>O material é físico ou digital?</summary>
-        <p>100% digital. Nada é enviado pelo correio: você consulta o livro no seu celular ou computador.</p>
+        <summary>Vou receber algo pelo correio?</summary>
+        <p>Não. O livro é digital: você lê na tela do celular, do tablet ou do computador.</p>
       </details>
       <details>
-        <summary>Preciso ter experiência na cozinha?</summary>
-        <p>Não. Cada receita traz o preparo passo a passo, explicado de forma simples.</p>
+        <summary>Preciso saber cozinhar bem?</summary>
+        <p>Não. Cada receita explica tudo passo a passo, de um jeito simples.</p>
       </details>
       <details>
         <summary>E se eu não gostar?</summary>
-        <p>Você tem 7 dias de garantia, pelo Código de Defesa do Consumidor, para pedir reembolso de qualquer compra digital.</p>
+        <p>Você tem 7 dias para pedir seu dinheiro de volta, sem complicação.</p>
       </details>
     </div>
+    <a href="#ofertas" class="btn btn--red" data-checkout data-cta="duvidas">QUERO MINHAS RECEITAS</a>
   </div>
 </section>
 
 </main>
 
 <footer class="footer">
-  <div class="container">
-    <p><strong>519 Receitas Natalinas: Sabores de Natal</strong></p>
-    <p class="small">Produto digital. Imagens ilustrativas. Pagamento processado com segurança via Lowify.</p>
-    <p class="small credits">Fotos via Wikimedia Commons: mesa de Natal © Chris Olszewski (CC BY-SA 4.0) · carnes © Peachyeung316 (CC BY-SA 4.0) · petiscos © Janbies (CC BY-SA 4.0) · massas © Ricettario di Mamidoli (CC BY-SA 4.0) · salada © Benreis (CC BY-SA 4.0) · sobremesa © Brina Blum (CC0). Recortadas e tratadas.</p>
+  <div class="wrap">
+    <p><strong>Receitas Natalinas: Sabores de Natal</strong></p>
+    <p class="small">Livro digital. Imagens ilustrativas. Pagamento feito com segurança pela Lowify.</p>
+    <p class="small credits">Fotos via Wikimedia Commons: mesa de Natal © Chris Olszewski (CC BY-SA 4.0) · carnes © Peachyeung316 (CC BY-SA 4.0) · petiscos © Janbies (CC BY-SA 4.0) · massas © Ricettario di Mamidoli (CC BY-SA 4.0) · sobremesa © Brina Blum (CC0). Recortadas e tratadas.</p>
   </div>
 </footer>
 
