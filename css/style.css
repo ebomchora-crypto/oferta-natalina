@@ -361,3 +361,42 @@ details p{margin:0;padding:0 20px 20px;color:var(--muted)}
   #prova .recipe-card figcaption{font:700 clamp(.72rem,1.8svh,.9rem)/1.2 var(--sans);margin:0;text-align:left}
   #prova .recipe-card:nth-child(n+4){grid-column:auto}
 }
+
+/* ---------- Menos espaço vazio: o conteúdo ocupa a tela ---------- */
+@media (max-width:1199px){
+  .vh{justify-content:flex-start;padding-top:clamp(14px,2.4svh,28px);padding-bottom:clamp(14px,2.4svh,28px)}
+  .vh>.container{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(8px,1.6svh,16px)}
+  .hero.vh>.container{justify-content:center}
+  .hero__cover img{height:clamp(110px,23svh,260px)!important}
+  .hero.vh h1{font-size:clamp(1.55rem,4.6svh,2.7rem)}
+  .hero.vh .lead{font-size:clamp(1rem,2.5svh,1.2rem)}
+
+  #prova .gallery{flex:1;min-height:0;grid-auto-rows:1fr}
+  #prova .recipe-card{min-height:0;height:100%}
+  #prova .recipe-card__frame{height:100%!important;aspect-ratio:auto!important}
+  #prova .recipe-card__frame img{height:100%}
+  #prova .recipe-card figcaption{font-size:clamp(.8rem,2svh,1rem)}
+  #prova .simple-list{margin:0}
+  #prova .simple-list li{font-size:clamp(.95rem,2.3svh,1.12rem)}
+
+  #bonus .bonus-grid{flex:1;min-height:0;grid-auto-rows:1fr;margin:0}
+  #bonus .bonus-card{padding:0 14px}
+  #bonus .bonus-card h3{font-size:clamp(1rem,2.5svh,1.25rem)}
+  #bonus .bonus-card p{font-size:clamp(.88rem,2.1svh,1.05rem)}
+  #bonus .bonus-card__icon{font-size:clamp(1.9rem,4.4svh,2.6rem)}
+
+  #ofertas .offers-grid{flex:1;min-height:0;grid-auto-rows:1fr;gap:clamp(22px,4svh,36px)}
+  #ofertas .offer{align-content:space-between}
+
+  #faq .faq{flex:1;min-height:0;grid-auto-rows:1fr;align-content:stretch;margin:0}
+  #faq details{display:flex;flex-direction:column;justify-content:center}
+  #faq summary{font-size:clamp(1.02rem,2.5svh,1.25rem)}
+}
+@media (max-width:1199px){
+  #bonus .bonus-card{align-content:center;row-gap:4px}
+  #ofertas .offer{align-content:center;row-gap:clamp(6px,1.4svh,14px)}
+  #ofertas .offer__list li{font-size:clamp(.9rem,2.1svh,1.05rem)}
+  #faq .faq{grid-auto-rows:auto;align-content:space-between}
+  #faq details{display:block}
+  #faq summary{padding:clamp(18px,4.6svh,40px) 52px clamp(18px,4.6svh,40px) 18px;font-size:clamp(1.05rem,2.6svh,1.3rem)}
+}
