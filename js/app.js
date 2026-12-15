@@ -51,10 +51,18 @@
     ? { title: "⏳ Oferta termina em", label: "Válida até 20/12/2026" }
     : { title: "⏳ Faltam para a ceia de Natal", label: "Até 24/12/2026" };
   document.querySelectorAll("[data-t]").forEach(function (n) { n.textContent = texts[n.getAttribute("data-t")]; });
+  var topbarTimer = document.querySelector("[data-topbar-timer]");
   var timer;
   function tick() {
     var diff = end - Date.now(), live = diff > 0;
     cdEls.forEach(function (n) { n.hidden = !live; });
+    if (topbarTimer) {
+      if (!live) { topbarTimer.hidden = true; }
+      else {
+        var sd = Math.floor(diff / 1000);
+        topbarTimer.textContent = "· faltam " + Math.floor(sd / 86400) + "d " + pad(Math.floor(sd % 86400 / 3600)) + "h " + pad(Math.floor(sd % 3600 / 60)) + "min";
+      }
+    }
     if (!live) { clearInterval(timer); return; }
     var s = Math.floor(diff / 1000), v = { d: Math.floor(s / 86400), h: pad(Math.floor(s % 86400 / 3600)), m: pad(Math.floor(s % 3600 / 60)), s: pad(s % 60) };
     document.querySelectorAll("[data-u]").forEach(function (n) { n.textContent = v[n.getAttribute("data-u")]; });
