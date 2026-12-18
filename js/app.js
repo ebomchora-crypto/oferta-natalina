@@ -69,6 +69,18 @@
   }
   if (tEl) { tick(); timer = setInterval(tick, 30000); }
 
+  /* ---------- Contato (só aparece com dado real) ---------- */
+  var ct = C.CONTACT || {};
+  document.querySelectorAll("[data-contact]").forEach(function (el) {
+    var bits = [];
+    if (ct.email) { var m = document.createElement("a"); m.href = "mailto:" + ct.email; m.textContent = ct.email; bits.push(m); }
+    if (ct.whatsapp) { var w = document.createElement("a"); w.href = "https://wa.me/" + ct.whatsapp.replace(/\D/g, ""); w.textContent = "WhatsApp"; w.rel = "noopener"; bits.push(w); }
+    if (!bits.length) return;
+    el.appendChild(document.createTextNode("Suporte: "));
+    bits.forEach(function (b, i) { if (i) el.appendChild(document.createTextNode(" · ")); el.appendChild(b); });
+    el.hidden = false;
+  });
+
   /* ---------- Prova social: só aparece com dados reais ---------- */
   var sp = C.SOCIAL_PROOF || {}, bar = document.querySelector("[data-proofbar]");
   if (bar && (sp.families || sp.rating)) {
@@ -96,9 +108,10 @@
   var hero = document.querySelector(".hero"), offers = document.getElementById("ofertas");
   if (sticky && "IntersectionObserver" in window) {
     sticky.hidden = false;
-    var heroOut = false, offersIn = false;
-    function upd() { sticky.classList.toggle("show", heroOut && !offersIn); }
+    var heroOut = false, offersIn = false, finalIn = false, finalEl = document.querySelector(".final");
+    function upd() { sticky.classList.toggle("show", heroOut && !offersIn && !finalIn); }
     new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; upd(); }).observe(hero);
     new IntersectionObserver(function (e) { offersIn = e[0].isIntersecting; upd(); }, { threshold: .15 }).observe(offers);
+    if (finalEl) new IntersectionObserver(function (e) { finalIn = e[0].isIntersecting; upd(); }, { threshold: .05 }).observe(finalEl);
   }
 })();

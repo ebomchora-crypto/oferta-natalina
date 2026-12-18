@@ -13,6 +13,9 @@ window.SITE_CONFIG = {
   CHRISTMAS: { month: 12, day: 24 },
   TIMEZONE_OFFSET: "-03:00",
 
+  // [INSERIR] Contato real do suporte. Só aparece no rodapé e nos termos quando preenchido.
+  CONTACT: { email: "", whatsapp: "" },   // whatsapp só com DDI+DDD, ex.: "5511999999999"
+
   // ===== PROVA SOCIAL: preencha SOMENTE com dados reais =====
   // Enquanto estiver vazio, a faixa e a seção de depoimentos ficam escondidas.
   SOCIAL_PROOF: {
